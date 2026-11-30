@@ -1,5 +1,11 @@
 # Su-30 Tail Hook / 苏-30 尾钩
 
+I apologize for this AI-made mod; I'm an outsider to all this. 
+生成这一坨AI模组，作为不资深外行，我很抱歉
+
+All of the following content was written by DeepseekV4.1F.
+以下内容皆为大肥鱼V4.1F生成
+
 A BepInEx plugin that gives Su-30 variants a working carrier arrestor hook, reusing the game's own `TailHook` physics — deploy, wire catch, and retract are all original-game behaviour.
 
 一个给苏-30 系列加装舰载尾钩的 BepInEx 插件。直接复用游戏原版 `TailHook` 物理：放下、勾索、收回全部走原版逻辑，不自己实现一套。
