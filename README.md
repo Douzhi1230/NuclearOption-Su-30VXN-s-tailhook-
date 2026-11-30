@@ -1,7 +1,10 @@
 # Su-30 Tail Hook / 苏-30 尾钩
 
 I apologize for this AI-made mod; I'm an outsider to all this. 
-生成这一坨AI模组，作为不资深外行，我很抱歉
+生成这一坨AI模组，作为完全的外行，我很抱歉
+
+If something breaks, the AI is the only one fixing it — and I'll push it as far as I can.
+如果有问题，我会尽可能让AI去修复的
 
 All of the following content was written by DeepseekV4.1F.
 以下内容皆为大肥鱼V4.1F生成
