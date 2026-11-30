@@ -14,7 +14,7 @@ A BepInEx plugin that gives Su-30 variants a working carrier arrestor hook, reus
 一个给苏-30 系列加装舰载尾钩的 BepInEx 插件。直接复用游戏原版 `TailHook` 物理：放下、勾索、收回全部走原版逻辑，不自己实现一套。
 
 > Tested on Su-30VXN (Solar Su-30). No game or third-party mod assets are included in this repository.
-> 在 Su-30VXN（Solar Su-30）上验证。本仓库不包含任何游戏或第三方模组资源。
+> 在 Su-30VXN（SolarSu30_1.0.1.1）上验证。本仓库不包含任何游戏或第三方模组资源。
 
 ---
 
